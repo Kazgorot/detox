@@ -12,11 +12,11 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
---green-950:#0a2c1f;--green-900:#0f3d2b;--green:#175a40;--green-600:#2c7d57;--green-100:#dcefe0;
---lime:#a9d653;--lime-deep:#79b23c;
+--green-950:#082733;--green-900:#0d3a4d;--green:#14607e;--green-600:#2e8fb5;--green-100:#dceef5;
+--lime:#5ecfe4;--lime-deep:#2ba7c7;
 --honey:#f0b429;--honey-deep:#c98a12;--honey-soft:#ffd97a;
---cream:#f4faf3;--cream-2:#e9f4e7;--white:#ffffff;
---ink:#12271d;--ink-soft:#4f6459;
+--cream:#f2fafc;--cream-2:#e6f3f8;--white:#ffffff;
+--ink:#0d2330;--ink-soft:#47616e;
 --serif:'Playfair Display',serif;--sans:'Manrope',sans-serif;
 }
 html{scroll-behavior:smooth}
@@ -30,17 +30,17 @@ h2 em{font-style:italic;color:var(--green-600)}
 .btn:hover{transform:translateY(-3px)}
 .btn-cta{background:linear-gradient(135deg,var(--honey),var(--honey-deep));color:#fffdf6;box-shadow:0 14px 34px rgba(201,138,18,.35)}
 .btn-cta:hover{box-shadow:0 20px 44px rgba(201,138,18,.45)}
-.btn-outline{background:transparent;color:var(--green-900);box-shadow:inset 0 0 0 2px rgba(15,61,43,.35)}
+.btn-outline{background:transparent;color:var(--green-900);box-shadow:inset 0 0 0 2px rgba(13,58,77,.35)}
 .btn-outline:hover{box-shadow:inset 0 0 0 2px var(--green-600)}
 .btn-dark{background:var(--green-900);color:var(--cream)}
 .btn-dark:hover{background:var(--green)}
 header{position:fixed;top:0;left:0;right:0;z-index:90;padding:18px 0;transition:background .4s,box-shadow .4s,padding .4s}
-header.scrolled{background:rgba(10,44,31,.92);backdrop-filter:blur(12px);box-shadow:0 10px 30px rgba(10,44,31,.25);padding:10px 0}
+header.scrolled{background:rgba(8,39,51,.92);backdrop-filter:blur(12px);box-shadow:0 10px 30px rgba(8,39,51,.25);padding:10px 0}
 .header-in{display:flex;align-items:center;justify-content:space-between;gap:18px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
 .logo img{height:46px;width:auto;display:block;flex:none}
 nav{display:flex;gap:26px}
-nav a{color:rgba(247,252,246,.85);text-decoration:none;font-weight:700;font-size:.9rem;transition:color .3s}
+nav a{color:rgba(246,251,252,.85);text-decoration:none;font-weight:700;font-size:.9rem;transition:color .3s}
 nav a:hover{color:var(--honey-soft)}
 .header-cta{background:linear-gradient(135deg,var(--honey),var(--honey-deep));color:#fffdf6;padding:11px 22px;border-radius:100px;font-weight:800;font-size:.88rem;text-decoration:none;white-space:nowrap;box-shadow:0 10px 24px rgba(201,138,18,.35)}
 @media (max-width:920px){nav{display:none}}
@@ -55,23 +55,23 @@ nav a:hover{color:var(--honey-soft)}
 .help-btn:hover{background:var(--honey-deep);color:#fffdf6}
 </style>
 <style>
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fdfefb;overflow:hidden;padding:140px 0 100px}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fbfefd;overflow:hidden;padding:140px 0 100px}
 .hero-bg{position:absolute;inset:-50px;background:url("{{IMG:hero}}") center/cover no-repeat;animation:heroZoom 22s ease-in-out infinite alternate;will-change:transform}
 @keyframes heroZoom{0%{transform:scale(1) translateY(0)}100%{transform:scale(1.14) translateY(-18px)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,44,31,.55),rgba(10,44,31,.28) 45%,rgba(10,44,31,.82))}
-.fog{position:absolute;width:70vw;height:36vh;border-radius:50%;background:radial-gradient(ellipse,rgba(244,250,243,.16),transparent 70%);filter:blur(30px);animation:fogMove 16s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,39,51,.55),rgba(8,39,51,.28) 45%,rgba(8,39,51,.82))}
+.fog{position:absolute;width:70vw;height:36vh;border-radius:50%;background:radial-gradient(ellipse,rgba(242,250,252,.16),transparent 70%);filter:blur(30px);animation:fogMove 16s ease-in-out infinite alternate}
 .fog.f1{top:22%;left:-16%}.fog.f2{bottom:14%;right:-18%;animation-delay:-8s}
 @keyframes fogMove{0%{transform:translateX(0)}100%{transform:translateX(9vw)}}
 .petal{position:absolute;top:-4vh;border-radius:50% 50% 50% 0;opacity:.85;animation:fall linear infinite;pointer-events:none}
 @keyframes fall{0%{transform:translateY(-6vh) translateX(0) rotate(0)}100%{transform:translateY(106vh) translateX(9vw) rotate(300deg)}}
 .hero .container{position:relative;z-index:2}
-.hero-kicker{display:inline-flex;align-items:center;gap:10px;background:rgba(244,250,243,.14);border:1px solid rgba(244,250,243,.3);backdrop-filter:blur(8px);padding:10px 20px;border-radius:100px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.76rem;margin-bottom:26px}
-.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);max-width:820px;text-shadow:0 6px 40px rgba(10,44,31,.45)}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;background:rgba(242,250,252,.14);border:1px solid rgba(242,250,252,.3);backdrop-filter:blur(8px);padding:10px 20px;border-radius:100px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.76rem;margin-bottom:26px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);max-width:820px;text-shadow:0 6px 40px rgba(8,39,51,.45)}
 .hero h1 em{font-style:italic;color:var(--honey-soft)}
-.hero-sub{max-width:640px;margin:24px 0 36px;font-size:1.08rem;color:rgba(253,254,251,.92)}
+.hero-sub{max-width:640px;margin:24px 0 36px;font-size:1.08rem;color:rgba(251,253,253,.92)}
 .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
 .hero-trust{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:40px}
-.trust-item{display:flex;align-items:center;gap:9px;font-size:.86rem;font-weight:600;color:rgba(247,252,246,.82)}
+.trust-item{display:flex;align-items:center;gap:9px;font-size:.86rem;font-weight:600;color:rgba(246,251,252,.82)}
 .trust-item svg{width:19px;height:19px;flex:none}
 .marquee{background:var(--green-950);color:var(--honey-soft);padding:14px 0;overflow:hidden;white-space:nowrap}
 .marquee-track{display:inline-flex;animation:marquee 26s linear infinite}
@@ -80,10 +80,10 @@ nav a:hover{color:var(--honey-soft)}
 @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .stats{background:var(--green-950);color:var(--cream);padding:14px 0 64px}
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.stat{background:rgba(244,250,243,.05);border:1px solid rgba(169,214,83,.25);border-radius:20px;padding:34px 26px;text-align:center;transition:transform .35s,border-color .35s,background .35s}
-.stat:hover{transform:translateY(-6px);border-color:var(--lime);background:rgba(169,214,83,.08)}
+.stat{background:rgba(242,250,252,.05);border:1px solid rgba(94,207,228,.25);border-radius:20px;padding:34px 26px;text-align:center;transition:transform .35s,border-color .35s,background .35s}
+.stat:hover{transform:translateY(-6px);border-color:var(--lime);background:rgba(94,207,228,.08)}
 .stat b{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(2rem,3.4vw,2.8rem);color:var(--lime);line-height:1}
-.stat span{display:block;margin-top:10px;font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(244,250,243,.75)}
+.stat span{display:block;margin-top:10px;font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(242,250,252,.75)}
 @media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:24px}}
 .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
 .about-list{margin-top:34px;display:grid;gap:20px}
@@ -91,19 +91,19 @@ nav a:hover{color:var(--honey-soft)}
 .about-item svg{width:26px;height:26px;flex:none;margin-top:2px}
 .about-item b{display:block;font-size:1.02rem}
 .about-item span{color:var(--ink-soft);font-size:.94rem}
-.art-frame{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(10,44,31,.28)}
+.art-frame{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(8,39,51,.28)}
 .art-frame::after{content:"";position:absolute;inset:0;border-radius:26px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
 .art-frame img{display:block;width:100%;height:auto}
 .art-badges{position:absolute;left:22px;right:22px;bottom:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.art-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(244,250,243,.94);backdrop-filter:blur(10px);border-radius:100px;padding:12px 22px;font-weight:800;font-size:.9rem;color:var(--green-900);text-decoration:none;box-shadow:0 12px 34px rgba(10,44,31,.3);transition:transform .3s,box-shadow .3s}
-.art-badge:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(10,44,31,.38)}
+.art-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(242,250,252,.94);backdrop-filter:blur(10px);border-radius:100px;padding:12px 22px;font-weight:800;font-size:.9rem;color:var(--green-900);text-decoration:none;box-shadow:0 12px 34px rgba(8,39,51,.3);transition:transform .3s,box-shadow .3s}
+.art-badge:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(8,39,51,.38)}
 .art-badge .play{width:22px;height:22px;border-radius:50%;background:var(--honey);display:inline-flex;align-items:center;justify-content:center;flex:none}
 .art-badge .play svg{width:10px;height:10px;margin-left:1px}
 @media (max-width:920px){.about-grid{grid-template-columns:1fr;gap:44px}}
 .props{background:var(--cream-2)}
 .props-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.prop-card{background:var(--white);border-radius:22px;padding:30px 26px;box-shadow:0 12px 34px rgba(10,44,31,.08);transition:transform .35s,box-shadow .35s;border:1px solid rgba(23,90,64,.08)}
-.prop-card:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(10,44,31,.14)}
+.prop-card{background:var(--white);border-radius:22px;padding:30px 26px;box-shadow:0 12px 34px rgba(8,39,51,.08);transition:transform .35s,box-shadow .35s;border:1px solid rgba(20,96,126,.08)}
+.prop-card:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(8,39,51,.14)}
 .prop-ico{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--green-100),var(--cream-2));display:flex;align-items:center;justify-content:center;margin-bottom:18px}
 .prop-ico svg{width:26px;height:26px}
 .prop-card b{font-size:1.06rem;display:block;margin-bottom:8px}
@@ -111,7 +111,7 @@ nav a:hover{color:var(--honey-soft)}
 @media (max-width:920px){.props-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.props-grid{grid-template-columns:1fr}}
 .path-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.path-card{background:var(--white);border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(10,44,31,.1);transition:transform .35s;position:relative}
+.path-card{background:var(--white);border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(8,39,51,.1);transition:transform .35s;position:relative}
 .path-card:hover{transform:translateY(-6px)}
 .path-photo{height:190px;overflow:hidden}
 .path-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -120,15 +120,15 @@ nav a:hover{color:var(--honey-soft)}
 .path-step{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--honey-deep);margin-bottom:8px}
 .path-body b{font-size:1rem}
 .path-body p{font-size:.88rem;color:var(--ink-soft);margin-top:6px}
-.path-help{position:absolute;top:10px;right:10px;z-index:3;width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(244,250,243,.85);background:rgba(10,44,31,.45);backdrop-filter:blur(6px);color:#fdfefb;font-weight:800;cursor:pointer;font-size:.9rem;display:flex;align-items:center;justify-content:center;transition:background .3s}
+.path-help{position:absolute;top:10px;right:10px;z-index:3;width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(242,250,252,.85);background:rgba(8,39,51,.45);backdrop-filter:blur(6px);color:#fbfefd;font-weight:800;cursor:pointer;font-size:.9rem;display:flex;align-items:center;justify-content:center;transition:background .3s}
 .path-help:hover{background:var(--honey-deep);border-color:var(--honey-deep)}
 @media (max-width:920px){.path-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:540px){.path-grid{grid-template-columns:1fr}}
 .prod-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center}
 .prod-visual{position:relative;max-width:460px}
-.prod-visual img{border-radius:26px;display:block;width:100%;box-shadow:0 30px 70px rgba(10,44,31,.25);transform:rotate(-1.5deg)}
+.prod-visual img{border-radius:26px;display:block;width:100%;box-shadow:0 30px 70px rgba(8,39,51,.25);transform:rotate(-1.5deg)}
 .discount-badge{position:absolute;top:-18px;left:-18px;z-index:2;background:linear-gradient(135deg,var(--honey),var(--honey-deep));color:#fffdf6;font-weight:900;font-size:1.15rem;padding:14px 18px;border-radius:18px;box-shadow:0 16px 36px rgba(201,138,18,.4);transform:rotate(-7deg)}
-.rate-badge{position:absolute;bottom:-14px;right:-10px;z-index:2;background:var(--white);color:var(--green-900);font-weight:800;font-size:.9rem;padding:11px 18px;border-radius:100px;box-shadow:0 14px 34px rgba(10,44,31,.22)}
+.rate-badge{position:absolute;bottom:-14px;right:-10px;z-index:2;background:var(--white);color:var(--green-900);font-weight:800;font-size:.9rem;padding:11px 18px;border-radius:100px;box-shadow:0 14px 34px rgba(8,39,51,.22)}
 .prod-tag{color:var(--ink-soft);margin-top:14px}
 .prod-feats{margin:26px 0;display:grid;gap:13px}
 .prod-feat{display:flex;align-items:center;gap:12px;font-weight:600;font-size:.96rem}
@@ -140,13 +140,13 @@ nav a:hover{color:var(--honey-soft)}
 .prod-actions{display:flex;gap:14px;flex-wrap:wrap}
 @media (max-width:920px){.prod-grid{grid-template-columns:1fr;gap:44px}.prod-visual{max-width:430px;margin:0 auto;transform:rotate(0)}}
 .usage{background:var(--cream);padding:90px 0}
-.usage-strip{margin-top:48px;background:linear-gradient(135deg,var(--green-950),var(--green-900) 55%,var(--green-600));border-radius:26px;padding:46px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;box-shadow:0 24px 60px rgba(10,44,31,.28)}
+.usage-strip{margin-top:48px;background:linear-gradient(135deg,var(--green-950),var(--green-900) 55%,var(--green-600));border-radius:26px;padding:46px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;box-shadow:0 24px 60px rgba(8,39,51,.28)}
 .usage-cell{text-align:center;padding:0 12px;position:relative}
-.usage-cell+.usage-cell::before{content:"";position:absolute;left:-12px;top:14%;height:72%;width:1px;background:rgba(169,214,83,.3)}
+.usage-cell+.usage-cell::before{content:"";position:absolute;left:-12px;top:14%;height:72%;width:1px;background:rgba(94,207,228,.3)}
 .usage-num{font-family:var(--serif);font-weight:900;font-size:2.9rem;line-height:1;color:var(--lime)}
 .usage-num i{font-style:normal;font-size:1.5rem;margin-left:2px}
-.usage-cell b{display:block;margin-top:12px;color:#fdfefb;font-size:1.02rem}
-.usage-cell span{display:block;margin-top:5px;font-size:.85rem;color:rgba(253,254,251,.65)}
+.usage-cell b{display:block;margin-top:12px;color:#fbfefd;font-size:1.02rem}
+.usage-cell span{display:block;margin-top:5px;font-size:.85rem;color:rgba(251,253,253,.65)}
 @media (max-width:920px){.usage-strip{grid-template-columns:repeat(2,1fr);gap:32px 18px}.usage-cell:nth-child(3)::before{display:none}}
 @media (max-width:540px){.usage-strip{grid-template-columns:1fr;gap:30px;padding:38px 22px}.usage-cell+.usage-cell::before{display:none}.usage-cell{padding:0}}
 .care-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
@@ -156,11 +156,11 @@ nav a:hover{color:var(--honey-soft)}
 .care-ico svg{width:23px;height:23px}
 .care-item b{display:block;font-size:1.02rem}
 .care-item p{color:var(--ink-soft);font-size:.93rem;margin-top:3px}
-.care-photo .care-frame{border-radius:26px;overflow:hidden;box-shadow:0 26px 60px rgba(10,44,31,.2)}
+.care-photo .care-frame{border-radius:26px;overflow:hidden;box-shadow:0 26px 60px rgba(8,39,51,.2)}
 .care-frame img{display:block;width:100%}
 @media (max-width:920px){.care-grid{grid-template-columns:1fr;gap:44px}}
 .faq-list{max-width:820px;margin:0 auto;display:grid;gap:14px}
-.faq-item{background:var(--white);border-radius:18px;box-shadow:0 10px 30px rgba(10,44,31,.07);overflow:hidden}
+.faq-item{background:var(--white);border-radius:18px;box-shadow:0 10px 30px rgba(8,39,51,.07);overflow:hidden}
 .faq-q{width:100%;background:none;border:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font:800 1rem var(--sans);color:var(--green-900);cursor:pointer;text-align:left}
 .faq-q .arr{width:26px;height:26px;flex:none;border-radius:50%;background:var(--green-100);display:flex;align-items:center;justify-content:center;transition:transform .35s}
 .faq-q .arr svg{width:12px;height:12px}
@@ -169,25 +169,25 @@ nav a:hover{color:var(--honey-soft)}
 .faq-a p{padding:0 24px 22px;color:var(--ink-soft);font-size:.95rem}
 .final{position:relative;padding:130px 0;color:var(--cream);text-align:center}
 .final-bg{position:absolute;inset:0;background:url("{{IMG:final}}") center/cover no-repeat}
-.final::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,44,31,.86),rgba(10,44,31,.92))}
+.final::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,39,51,.86),rgba(8,39,51,.92))}
 .final .container{position:relative;z-index:2}
 .final h2{font-size:clamp(2.1rem,4.4vw,3.2rem);max-width:820px;margin:0 auto}
 .final h2 em{font-style:italic;color:var(--lime)}
-.final p.lead{max-width:640px;margin:22px auto 36px;color:rgba(244,250,243,.88)}
-footer{background:var(--green-950);color:rgba(244,250,243,.6);padding:34px 0;font-size:.85rem}
+.final p.lead{max-width:640px;margin:22px auto 36px;color:rgba(242,250,252,.88)}
+footer{background:var(--green-950);color:rgba(242,250,252,.6);padding:34px 0;font-size:.85rem}
 .footer-in{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-footer a{color:rgba(244,250,243,.85);text-decoration:none}
-.disc{background:var(--green-950);color:rgba(244,250,243,.55);text-align:center;font-size:.78rem;padding:0 20px 34px}
-.to-top{position:fixed;right:22px;bottom:22px;z-index:80;width:52px;height:52px;border-radius:50%;background:var(--green-900);color:var(--lime);border:none;cursor:pointer;font-size:1.25rem;box-shadow:0 14px 34px rgba(10,44,31,.4);opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:translateY(10px)}
+footer a{color:rgba(242,250,252,.85);text-decoration:none}
+.disc{background:var(--green-950);color:rgba(242,250,252,.55);text-align:center;font-size:.78rem;padding:0 20px 34px}
+.to-top{position:fixed;right:22px;bottom:22px;z-index:80;width:52px;height:52px;border-radius:50%;background:var(--green-900);color:var(--lime);border:none;cursor:pointer;font-size:1.25rem;box-shadow:0 14px 34px rgba(8,39,51,.4);opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:translateY(10px)}
 .to-top.show{opacity:1;pointer-events:auto;transform:none}
-.sticky-buy{position:fixed;left:0;right:0;bottom:0;z-index:85;background:rgba(10,44,31,.96);backdrop-filter:blur(10px);padding:10px 16px;display:flex;justify-content:center;gap:14px;align-items:center;transform:translateY(110%);transition:transform .4s}
+.sticky-buy{position:fixed;left:0;right:0;bottom:0;z-index:85;background:rgba(8,39,51,.96);backdrop-filter:blur(10px);padding:10px 16px;display:flex;justify-content:center;gap:14px;align-items:center;transform:translateY(110%);transition:transform .4s}
 .sticky-buy.show{transform:none}
 .sticky-buy .btn{padding:12px 26px;font-size:.92rem}
-.sticky-buy small{color:rgba(244,250,243,.75);font-size:.78rem}
+.sticky-buy small{color:rgba(242,250,252,.75);font-size:.78rem}
 .modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .35s}
 .modal.open{opacity:1;pointer-events:auto}
-.modal-backdrop{position:absolute;inset:0;background:rgba(10,44,31,.72);backdrop-filter:blur(6px)}
-.modal-card{position:relative;z-index:2;background:var(--white);border-radius:26px;max-width:640px;width:100%;max-height:88vh;overflow:auto;padding:34px;box-shadow:0 40px 90px rgba(10,44,31,.5);transform:translateY(18px);transition:transform .35s}
+.modal-backdrop{position:absolute;inset:0;background:rgba(8,39,51,.72);backdrop-filter:blur(6px)}
+.modal-card{position:relative;z-index:2;background:var(--white);border-radius:26px;max-width:640px;width:100%;max-height:88vh;overflow:auto;padding:34px;box-shadow:0 40px 90px rgba(8,39,51,.5);transform:translateY(18px);transition:transform .35s}
 .modal.open .modal-card{transform:none}
 .modal-close{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:none;background:var(--cream-2);color:var(--green-900);font-size:1rem;cursor:pointer;z-index:3}
 .modal h3{font-size:1.5rem;margin-bottom:6px}
@@ -199,7 +199,7 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
 .modal-feat{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;font-weight:600}
 .modal-feat svg{width:19px;height:19px;flex:none;margin-top:2px}
 .pop-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:26px;align-items:center}
-.pop-photo img{border-radius:18px;width:100%;display:block;box-shadow:0 16px 40px rgba(10,44,31,.2)}
+.pop-photo img{border-radius:18px;width:100%;display:block;box-shadow:0 16px 40px rgba(8,39,51,.2)}
 @media (max-width:640px){.pop-grid{grid-template-columns:1fr}}
 .src-list{display:grid;gap:12px;margin-top:14px}
 .src-item{padding:14px 16px;background:var(--cream);border-radius:14px;font-size:.92rem}
@@ -235,12 +235,12 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
     <p class="hero-sub">8 алтайских трав в одной капсуле: солянка, расторопша, одуванчик, володушка, бессмертник, курильский чай, чага и лопух. Природная поддержка очищения организма — собрано в чистых предгорьях Алтая.</p>
     <div class="hero-actions">
       <a class="btn btn-cta" href="https://www.wildberries.ru/catalog/2007224564/detail.aspx" target="_blank" rel="noopener">Забрать со скидкой 68%</a>
-      <a class="btn btn-outline" href="#about" style="color:#fdfefb;box-shadow:inset 0 0 0 2px rgba(244,250,243,.5)">Узнать о пользе</a>
+      <a class="btn btn-outline" href="#about" style="color:#fbfefd;box-shadow:inset 0 0 0 2px rgba(242,250,252,.5)">Узнать о пользе</a>
     </div>
     <div class="hero-trust">
-      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="#a9d653" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>100% натуральный состав</div>
-      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="#a9d653" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>8 трав в одной капсуле</div>
-      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="#a9d653" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Собрано на Алтае</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="#5ecfe4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>100% натуральный состав</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="#5ecfe4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>8 трав в одной капсуле</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="#5ecfe4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Собрано на Алтае</div>
     </div>
   </div>
 </section>
@@ -274,15 +274,15 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
       </div>
       <div class="about-list">
         <div class="about-item reveal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#79b23c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-6.5 8-11a8 8 0 0 0-16 0c0 4.5 4 8 8 11z"/><path d="M12 8v6M9.5 11h5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2ba7c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-6.5 8-11a8 8 0 0 0-16 0c0 4.5 4 8 8 11z"/><path d="M12 8v6M9.5 11h5"/></svg>
           <div><b>Комплекс из 8 трав</b><span>солянка, расторопша, одуванчик, володушка, бессмертник, курильский чай, чага, лопух</span></div>
         </div>
         <div class="about-item reveal d1">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#79b23c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-6.5 8-11a8 8 0 0 0-16 0c0 4.5 4 8 8 11z"/><path d="M8 11c1.3 1 2.7 1 4 0s2.7-1 4 0"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2ba7c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-6.5 8-11a8 8 0 0 0-16 0c0 4.5 4 8 8 11z"/><path d="M8 11c1.3 1 2.7 1 4 0s2.7-1 4 0"/></svg>
           <div><b>Концентрированная форма</b><span>экстракция и бережный помол вместо простого измельчённого сырья с балластом</span></div>
         </div>
         <div class="about-item reveal d2">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#79b23c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2ba7c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
           <div><b>Прозрачная капсула без диоксида титана</b><span>видно настоящее содержимое — никаких скрывающих красителей</span></div>
         </div>
       </div>
@@ -291,7 +291,7 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
       <div class="art-frame"><img src="{{IMG:herbs}}" alt="Алтайские травы детокс-сбора — расторопша, одуванчик, бессмертник, чага" loading="lazy"></div>
       <div class="art-badges">
         <button class="art-badge" data-modal="videoModal">
-          <span class="play"><svg viewBox="0 0 12 12" fill="#0a2c1f"><path d="M2.5 1.5v9l7.5-4.5z"/></svg></span>
+          <span class="play"><svg viewBox="0 0 12 12" fill="#082733"><path d="M2.5 1.5v9l7.5-4.5z"/></svg></span>
           Смотреть
         </button>
       </div>
@@ -309,12 +309,12 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
       <p>В составе — только растения, известные сибирской фитотерапии. Кратко о каждом по открытым данным фитотерапевтической литературы.</p>
     </div>
     <div class="props-grid">
-      <div class="prop-card reveal"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-5.5-7-9.5C5 7 8 4 12 4s7 3 7 7.5c0 4-3 7.5-7 9.5z"/><path d="M12 4v17"/></svg></div><b>Расторопша</b><p>Силимарин поддерживает печень — главный орган естественного очищения организма.</p></div>
-      <div class="prop-card reveal d1"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><b>Солянка холмовая</b><p>Традиционно применяется для поддержки печени и обмена веществ.</p></div>
-      <div class="prop-card reveal d2"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3-5 5-8z"/></svg></div><b>Одуванчик и володушка</b><p>Горечи поддерживают желчеотделение и комфортное пищеварение.</p></div>
-      <div class="prop-card reveal"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c4-1 8-5 9-10l5-5-1 6c-1 5-5 9-10 10z"/></svg></div><b>Бессмертник</b><p>Классика желчегонных сборов — ощущение лёгкости после еды.</p></div>
-      <div class="prop-card reveal d1"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 2 6 6 6 10a6 6 0 0 1-12 0c0-4 3-8 6-10z"/></svg></div><b>Чага</b><p>Березовый гриб — традиционная антиоксидантная поддержка тонуса.</p></div>
-      <div class="prop-card reveal d2"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c0-4 3-7 8-7s8 3 8 7"/><path d="M4 12c0 4 3 7 8 7s8-3 8-7M2 12h20"/></svg></div><b>Лопух</b><p>Корень лопуха издавна ценился для поддержки обмена веществ и чистоты кожи.</p></div>
+      <div class="prop-card reveal"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-5.5-7-9.5C5 7 8 4 12 4s7 3 7 7.5c0 4-3 7.5-7 9.5z"/><path d="M12 4v17"/></svg></div><b>Расторопша</b><p>Силимарин поддерживает печень — главный орган естественного очищения организма.</p></div>
+      <div class="prop-card reveal d1"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><b>Солянка холмовая</b><p>Традиционно применяется для поддержки печени и обмена веществ.</p></div>
+      <div class="prop-card reveal d2"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3-5 5-8z"/></svg></div><b>Одуванчик и володушка</b><p>Горечи поддерживают желчеотделение и комфортное пищеварение.</p></div>
+      <div class="prop-card reveal"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c4-1 8-5 9-10l5-5-1 6c-1 5-5 9-10 10z"/></svg></div><b>Бессмертник</b><p>Классика желчегонных сборов — ощущение лёгкости после еды.</p></div>
+      <div class="prop-card reveal d1"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 2 6 6 6 10a6 6 0 0 1-12 0c0-4 3-8 6-10z"/></svg></div><b>Чага</b><p>Березовый гриб — традиционная антиоксидантная поддержка тонуса.</p></div>
+      <div class="prop-card reveal d2"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c0-4 3-7 8-7s8 3 8 7"/><path d="M4 12c0 4 3 7 8 7s8-3 8-7M2 12h20"/></svg></div><b>Лопух</b><p>Корень лопуха издавна ценился для поддержки обмена веществ и чистоты кожи.</p></div>
     </div>
   </div>
 </section>
@@ -359,10 +359,10 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
       <h2 class="reveal d1">Детокс <em>от AltayEco</em></h2>
       <p class="prod-tag reveal d1">Комплекс 8 алтайских трав в капсулах. Натуральная поддержка очищения организма и комфорта пищеварения.</p>
       <div class="prod-feats reveal d2">
-        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 8 трав в одной капсуле — солянка, расторопша, одуванчик, володушка, бессмертник, курильский чай, чага, лопух</div>
-        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> МКЦ в составе — природный энтеросорбент</div>
-        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Прозрачная капсула без диоксида титана, контроль первого вскрытия</div>
-        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Срок хранения 24 месяца</div>
+        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 8 трав в одной капсуле — солянка, расторопша, одуванчик, володушка, бессмертник, курильский чай, чага, лопух</div>
+        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> МКЦ в составе — природный энтеросорбент</div>
+        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Прозрачная капсула без диоксида титана, контроль первого вскрытия</div>
+        <div class="prod-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Срок хранения 24 месяца</div>
       </div>
       <div class="prod-price reveal d2"><span class="now">447 ₽</span><span class="old">1 400 ₽</span><span class="save">выгода 953 ₽</span></div>
       <div class="prod-actions reveal d3">
@@ -397,19 +397,19 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
       </div>
       <div class="care-list">
         <div class="care-item reveal">
-          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="8" height="16" rx="4"/><path d="M8 10h8"/></svg></div>
+          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="8" height="16" rx="4"/><path d="M8 10h8"/></svg></div>
           <div><b>Прозрачная капсула без диоксида титана</b><p>Вы видите настоящее содержимое: растительный комплекс без скрывающих добавок.</p></div>
         </div>
         <div class="care-item reveal d1">
-          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
           <div><b>Контроль первого вскрытия</b><p>Фольга под крышкой гарантирует: банка не открывалась до вас.</p></div>
         </div>
         <div class="care-item reveal d2">
-          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a4 4 0 0 1 4 4c2.5.5 4 2.5 4 5a5 5 0 0 1-3 4.6V18a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4v-1.4A5 5 0 0 1 4 12c0-2.5 1.5-4.5 4-5a4 4 0 0 1 4-4z"/><path d="M12 8v13"/></svg></div>
+          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a4 4 0 0 1 4 4c2.5.5 4 2.5 4 5a5 5 0 0 1-3 4.6V18a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4v-1.4A5 5 0 0 1 4 12c0-2.5 1.5-4.5 4-5a4 4 0 0 1 4-4z"/><path d="M12 8v13"/></svg></div>
           <div><b>Дозировка одобрена врачом</b><p>Рекомендации по приёму согласованы с практикующим врачом-фитотерапевтом.</p></div>
         </div>
         <div class="care-item reveal d3">
-          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+          <div class="care-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
           <div><b>МКЦ — природный энтеросорбент</b><p>Микрокристаллическая целлюлоза помогает выводить шлаки и токсины и поддерживает комфортное пищеварение.</p></div>
         </div>
       </div>
@@ -513,9 +513,9 @@ footer a{color:rgba(244,250,243,.85);text-decoration:none}
         <div class="modal-price"><span class="now">447 ₽</span><span class="old">1 400 ₽</span></div>
         <p class="modal-desc">Комплекс 8 алтайских трав в капсулах для натуральной поддержки очищения организма. Травы собраны в предгорьях Алтая.</p>
         <div class="modal-feats">
-          <div class="modal-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Состав: солянка, расторопша, одуванчик, володушка, бессмертник, курильский чай, чага, лопух, МКЦ</div>
-          <div class="modal-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Прозрачная капсула без диоксида титана</div>
-          <div class="modal-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2c7d57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Контроль первого вскрытия · срок хранения 24 мес</div>
+          <div class="modal-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Состав: солянка, расторопша, одуванчик, володушка, бессмертник, курильский чай, чага, лопух, МКЦ</div>
+          <div class="modal-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Прозрачная капсула без диоксида титана</div>
+          <div class="modal-feat"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Контроль первого вскрытия · срок хранения 24 мес</div>
         </div>
         <a class="btn btn-dark" href="https://www.wildberries.ru/catalog/2007224564/detail.aspx" target="_blank" rel="noopener">Купить на WB — 447 ₽</a>
       </div>
@@ -547,7 +547,7 @@ toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.14});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 (function(){const hb=document.querySelector('.hero');if(!hb)return;
-const colors=['rgba(169,214,83,.55)','rgba(244,250,243,.65)','rgba(240,180,41,.4)'];
+const colors=['rgba(94,207,228,.55)','rgba(242,250,252,.65)','rgba(240,180,41,.4)'];
 for(let i=0;i<16;i++){const p=document.createElement('i');p.className='petal';
 p.style.left=Math.random()*100+'vw';
 p.style.width=p.style.height=(5+Math.random()*8)+'px';
