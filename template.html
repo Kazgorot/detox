@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;0,900;1,700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="{{IMG:logo}}">
+<link rel="icon" type="image/png" href="{{IMG:favicon}}">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -86,6 +86,7 @@ nav a:hover{color:var(--honey-soft)}
 .stat span{display:block;margin-top:10px;font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(242,250,252,.75)}
 @media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:24px}}
 .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.about-art{position:relative}
 .about-list{margin-top:34px;display:grid;gap:20px}
 .about-item{display:flex;gap:16px;align-items:flex-start}
 .about-item svg{width:26px;height:26px;flex:none;margin-top:2px}
@@ -104,8 +105,8 @@ nav a:hover{color:var(--honey-soft)}
 .props-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .prop-card{background:var(--white);border-radius:22px;padding:30px 26px;box-shadow:0 12px 34px rgba(8,39,51,.08);transition:transform .35s,box-shadow .35s;border:1px solid rgba(20,96,126,.08)}
 .prop-card:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(8,39,51,.14)}
-.prop-ico{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--green-100),var(--cream-2));display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-.prop-ico svg{width:26px;height:26px}
+.prop-ico{width:74px;height:74px;margin-bottom:16px;display:flex;align-items:center;justify-content:center}
+.prop-ico img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;filter:saturate(1.08)}
 .prop-card b{font-size:1.06rem;display:block;margin-bottom:8px}
 .prop-card p{color:var(--ink-soft);font-size:.94rem}
 @media (max-width:920px){.props-grid{grid-template-columns:repeat(2,1fr)}}
@@ -174,16 +175,15 @@ nav a:hover{color:var(--honey-soft)}
 .final h2{font-size:clamp(2.1rem,4.4vw,3.2rem);max-width:820px;margin:0 auto}
 .final h2 em{font-style:italic;color:var(--lime)}
 .final p.lead{max-width:640px;margin:22px auto 36px;color:rgba(242,250,252,.88)}
-footer{background:var(--green-950);color:rgba(242,250,252,.6);padding:34px 0;font-size:.85rem}
-.footer-in{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer{background:var(--green-950);color:rgba(242,250,252,.6);padding:56px 0;font-size:.88rem}
+.footer-in{display:flex;align-items:flex-start;justify-content:space-between;gap:26px;flex-wrap:wrap}
+.footer-brand{font-weight:800;color:rgba(242,250,252,.85)}
+.footer-others-title{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:rgba(242,250,252,.45);margin-bottom:9px}
+.footer-others-links{display:flex;gap:8px 22px;flex-wrap:wrap}
 footer a{color:rgba(242,250,252,.85);text-decoration:none}
 .disc{background:var(--green-950);color:rgba(242,250,252,.55);text-align:center;font-size:.78rem;padding:0 20px 34px}
 .to-top{position:fixed;right:22px;bottom:22px;z-index:80;width:52px;height:52px;border-radius:50%;background:var(--green-900);color:var(--lime);border:none;cursor:pointer;font-size:1.25rem;box-shadow:0 14px 34px rgba(8,39,51,.4);opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:translateY(10px)}
 .to-top.show{opacity:1;pointer-events:auto;transform:none}
-.sticky-buy{position:fixed;left:0;right:0;bottom:0;z-index:85;background:rgba(8,39,51,.96);backdrop-filter:blur(10px);padding:10px 16px;display:flex;justify-content:center;gap:14px;align-items:center;transform:translateY(110%);transition:transform .4s}
-.sticky-buy.show{transform:none}
-.sticky-buy .btn{padding:12px 26px;font-size:.92rem}
-.sticky-buy small{color:rgba(242,250,252,.75);font-size:.78rem}
 .modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .35s}
 .modal.open{opacity:1;pointer-events:auto}
 .modal-backdrop{position:absolute;inset:0;background:rgba(8,39,51,.72);backdrop-filter:blur(6px)}
@@ -309,12 +309,12 @@ footer a{color:rgba(242,250,252,.85);text-decoration:none}
       <p>В составе — только растения, известные сибирской фитотерапии. Кратко о каждом по открытым данным фитотерапевтической литературы.</p>
     </div>
     <div class="props-grid">
-      <div class="prop-card reveal"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2-7-5.5-7-9.5C5 7 8 4 12 4s7 3 7 7.5c0 4-3 7.5-7 9.5z"/><path d="M12 4v17"/></svg></div><b>Расторопша</b><p>Силимарин поддерживает печень — главный орган естественного очищения организма.</p></div>
-      <div class="prop-card reveal d1"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><b>Солянка холмовая</b><p>Традиционно применяется для поддержки печени и обмена веществ.</p></div>
-      <div class="prop-card reveal d2"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3-5 5-8z"/></svg></div><b>Одуванчик и володушка</b><p>Горечи поддерживают желчеотделение и комфортное пищеварение.</p></div>
-      <div class="prop-card reveal"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c4-1 8-5 9-10l5-5-1 6c-1 5-5 9-10 10z"/></svg></div><b>Бессмертник</b><p>Классика желчегонных сборов — ощущение лёгкости после еды.</p></div>
-      <div class="prop-card reveal d1"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 2 6 6 6 10a6 6 0 0 1-12 0c0-4 3-8 6-10z"/></svg></div><b>Чага</b><p>Березовый гриб — традиционная антиоксидантная поддержка тонуса.</p></div>
-      <div class="prop-card reveal d2"><div class="prop-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2e8fb5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c0-4 3-7 8-7s8 3 8 7"/><path d="M4 12c0 4 3 7 8 7s8-3 8-7M2 12h20"/></svg></div><b>Лопух</b><p>Корень лопуха издавна ценился для поддержки обмена веществ и чистоты кожи.</p></div>
+      <div class="prop-card reveal"><div class="prop-ico"><img src="{{IMG:p1}}" alt="Расторопша — ботаническая иллюстрация" loading="lazy"></div><b>Расторопша</b><p>Силимарин поддерживает печень — главный орган естественного очищения организма.</p></div>
+      <div class="prop-card reveal d1"><div class="prop-ico"><img src="{{IMG:p2}}" alt="Солянка холмовая — ботаническая иллюстрация" loading="lazy"></div><b>Солянка холмовая</b><p>Традиционно применяется для поддержки печени и обмена веществ.</p></div>
+      <div class="prop-card reveal d2"><div class="prop-ico"><img src="{{IMG:p3}}" alt="Одуванчик и володушка — ботаническая иллюстрация" loading="lazy"></div><b>Одуванчик и володушка</b><p>Горечи поддерживают желчеотделение и комфортное пищеварение.</p></div>
+      <div class="prop-card reveal"><div class="prop-ico"><img src="{{IMG:p4}}" alt="Бессмертник — ботаническая иллюстрация" loading="lazy"></div><b>Бессмертник</b><p>Классика желчегонных сборов — ощущение лёгкости после еды.</p></div>
+      <div class="prop-card reveal d1"><div class="prop-ico"><img src="{{IMG:p5}}" alt="Чага — ботаническая иллюстрация" loading="lazy"></div><b>Чага</b><p>Березовый гриб — традиционная антиоксидантная поддержка тонуса.</p></div>
+      <div class="prop-card reveal d2"><div class="prop-ico"><img src="{{IMG:p6}}" alt="Лопух — ботаническая иллюстрация" loading="lazy"></div><b>Лопух</b><p>Корень лопуха издавна ценился для поддержки обмена веществ и чистоты кожи.</p></div>
     </div>
   </div>
 </section>
@@ -382,7 +382,7 @@ footer a{color:rgba(242,250,252,.85);text-decoration:none}
     <div class="usage-strip">
       <div class="usage-cell reveal"><div class="usage-num">2<i>×</i></div><b>раза в день</b><span>утром и вечером</span></div>
       <div class="usage-cell reveal d1"><div class="usage-num">1</div><b>капсула на приём</b><span>запивая водой</span></div>
-      <div class="usage-cell reveal d2"><div class="usage-num">30</div><b>минут до еды</b><span>для лучшего эффекта</span></div>
+      <div class="usage-cell reveal d2"><div class="usage-num">60</div><b>капсул в упаковке</b><span>по 450 мг экстракта</span></div>
       <div class="usage-cell reveal d3"><div class="usage-num">24</div><b>месяца хранения</b><span>в сухом месте, до +25 °C</span></div>
     </div>
   </div>
@@ -463,16 +463,19 @@ footer a{color:rgba(242,250,252,.85);text-decoration:none}
 
 <footer>
   <div class="container footer-in">
-    <div>© AltayEco · травы с Алтая</div>
+    <div class="footer-brand">© AltayEco · травы с Алтая</div>
+    <div class="footer-others">
+      <div class="footer-others-title">Другие наши товары:</div>
+      <div class="footer-others-links">
+        <a href="https://kazgorot.github.io/osina/" target="_blank" rel="noopener">Кора осины</a>
+        <a href="https://kazgorot.github.io/laptchatka/" target="_blank" rel="noopener">Лапчатка белая</a>
+      </div>
+    </div>
     <div><a href="https://www.wildberries.ru/catalog/2007224564/detail.aspx" target="_blank" rel="noopener">Наш магазин на Wildberries</a></div>
   </div>
 </footer>
 <div class="disc">Не является БАД. Не является лекарственным средством. Перед применением необходима консультация со специалистом.</div>
 
-<div class="sticky-buy" id="stickyBuy">
-  <small>Детокс AltayEco · 447 ₽ вместо 1 400 ₽</small>
-  <a class="btn btn-cta" href="https://www.wildberries.ru/catalog/2007224564/detail.aspx" target="_blank" rel="noopener">Купить на WB</a>
-</div>
 <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
 
 <div class="modal" id="sourcesModal">
@@ -533,12 +536,11 @@ footer a{color:rgba(242,250,252,.85);text-decoration:none}
 </div>
 
 <script>
-const header=document.getElementById('header'),toTop=document.getElementById('toTop'),stickyBuy=document.getElementById('stickyBuy');
+const header=document.getElementById('header'),toTop=document.getElementById('toTop');
 const onScroll=()=>{
   const y=scrollY;
   header.classList.toggle('scrolled',y>40);
   toTop.classList.toggle('show',y>700);
-  stickyBuy.classList.toggle('show',y>innerHeight*.9);
   const hb=document.getElementById('heroBg');
   if(hb&&y<innerHeight)hb.style.transform=`translateY(${y*.24}px)`;
 };
